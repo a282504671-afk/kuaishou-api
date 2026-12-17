@@ -1,7 +1,6 @@
 {
-  "name": "video-parser",
-  "version": "1.0.0",
-  "dependencies": {
-    "express": "^4.18.0"
-  }
+    "private":  true,
+    "description":  "Kuaishou dedicated parser API built on the bili-parse-v2 foundation",
+    "name":  "kuaishou-api",
+    "version":  "1.0.0"
 }

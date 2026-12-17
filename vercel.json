@@ -1,18 +1,13 @@
 {
-  "builds": [
-    {
-      "src": "index.js",
-      "use": "@vercel/node"
+  "functions": {
+    "api/parse.js": {
+      "maxDuration": 30
     }
-  ],
-  "routes": [
+  },
+  "rewrites": [
     {
-      "src": "/api/parse",
-      "dest": "index.js"
-    },
-    {
-      "src": "/api/parse.js",
-      "dest": "index.js"
+      "source": "/(.*)",
+      "destination": "/api/parse"
     }
   ]
 }
